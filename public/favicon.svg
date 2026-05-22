@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#030303"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="#10b981" stroke-width="2" opacity="0.5"/>
+  <text x="50%" y="50%" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, 'Fira Code', monospace" font-size="26" font-weight="700" fill="#a7f3d0" letter-spacing="2">RM</text>
+</svg>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mouracode.multasgo.com.br/sitemap.xml
